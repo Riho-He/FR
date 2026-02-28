@@ -5,7 +5,7 @@
   var output = document.getElementById('output');
 
   function render(text) {
-    output.textContent = text;
+    if (output) output.textContent = text;
   }
 
   runButton.addEventListener('click', function () {
