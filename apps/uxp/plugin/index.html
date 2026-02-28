@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>FR UXP</title>
+    <style>
+      :root {
+        font-family: Arial, sans-serif;
+      }
+      body {
+        margin: 0;
+        padding: 12px;
+        background: #f4f4f4;
+        color: #222;
+      }
+      .panel {
+        display: grid;
+        gap: 8px;
+      }
+      input,
+      button {
+        font-size: 13px;
+        padding: 8px;
+      }
+      pre {
+        margin: 0;
+        background: #fff;
+        border: 1px solid #ddd;
+        padding: 8px;
+        min-height: 88px;
+        white-space: pre-wrap;
+        word-break: break-word;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="panel">
+      <label for="prompt">Prompt</label>
+      <input id="prompt" type="text" placeholder="Describe image edit..." />
+      <button id="run" type="button">Run (Mock)</button>
+      <pre id="output">idle</pre>
+    </div>
+    <script src="index.js"></script>
+  </body>
+</html>

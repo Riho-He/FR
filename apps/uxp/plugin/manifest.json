@@ -1,0 +1,44 @@
+{
+  "manifestVersion": 5,
+  "id": "com.riho.fr.uxp",
+  "name": "FR UXP Panel",
+  "version": "0.1.0",
+  "main": "index.html",
+  "host": {
+    "app": "PS",
+    "minVersion": "22.0.0"
+  },
+  "requiredPermissions": {
+    "network": {
+      "domains": [
+        "http://127.0.0.1:8787",
+        "http://localhost:8787"
+      ]
+    }
+  },
+  "entrypoints": [
+    {
+      "type": "panel",
+      "id": "fr-uxp-panel",
+      "label": {
+        "default": "FR UXP"
+      },
+      "minimumSize": {
+        "width": 260,
+        "height": 220
+      },
+      "maximumSize": {
+        "width": 1200,
+        "height": 1200
+      },
+      "preferredDockedSize": {
+        "width": 320,
+        "height": 260
+      },
+      "preferredFloatingSize": {
+        "width": 360,
+        "height": 320
+      }
+    }
+  ]
+}

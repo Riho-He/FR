@@ -1,0 +1,36 @@
+:root {
+  font-family: Arial, sans-serif;
+  color: #202020;
+}
+
+body {
+  margin: 0;
+  padding: 12px;
+  background: #f5f5f5;
+}
+
+.panel {
+  display: grid;
+  gap: 8px;
+}
+
+h1 {
+  margin: 0 0 4px;
+  font-size: 14px;
+}
+
+input,
+button {
+  padding: 8px;
+  font-size: 13px;
+}
+
+pre {
+  min-height: 90px;
+  margin: 0;
+  background: #fff;
+  border: 1px solid #ddd;
+  padding: 8px;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
