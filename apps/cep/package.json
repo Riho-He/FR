@@ -1,0 +1,9 @@
+{
+  "name": "@fr/cep",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "build": "node -e \"console.log('CEP skeleton ready')\"",
+    "lint": "eslint client/js host --ext .js,.jsx"
+  }
+}
