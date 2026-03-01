@@ -1,6 +1,4 @@
-import { submitJob } from '@fr/core';
-
-const endpoint = 'http://127.0.0.1:8787/v1';
+import { DEFAULT_ENDPOINT, submitJob } from '@fr/core';
 
 const promptInput = document.getElementById('prompt') as HTMLInputElement | null;
 const runButton = document.getElementById('run') as HTMLButtonElement | null;
@@ -27,7 +25,7 @@ runButton.addEventListener('click', async () => {
   runButton.disabled = true;
 
   try {
-    const result = await submitJob({ prompt, mode: 'mock' }, endpoint);
+    const result = await submitJob({ prompt, mode: 'mock' }, DEFAULT_ENDPOINT);
     render(JSON.stringify(result, null, 2));
   } catch (error) {
     const message = error instanceof Error ? error.message : String(error);

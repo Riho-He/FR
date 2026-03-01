@@ -15,7 +15,7 @@ export type AigcResponse = {
 
 export const DEFAULT_ENDPOINT = 'http://127.0.0.1:8787';
 
-function ensurePrompt(req: AigcRequest): void {
+export function ensurePrompt(req: AigcRequest): void {
   if (!req.prompt || req.prompt.trim().length === 0) {
     throw new Error('prompt must not be empty');
   }
